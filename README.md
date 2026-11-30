@@ -9,6 +9,10 @@
 
 ## <img src="https://glitch-art.vercel.app/api/simple?word=Hi%20I'm%20Chang-Jin&font=Doto" alt="Hi I'm Chang-Jin" /> 👋
 
+프로그래밍과 아트에 관심이 많습니다 🎨
+
+**Contributed to** · VoiceStudio ★120k · Home Assistant ★93k · Zola ★18k · Assimp ★13k
+
 ## 🎮 Games
 
 ### Steam
