@@ -256,15 +256,6 @@
   </tr>
 </table>
 
-## 🤝 Team Projects
-
-| 프로젝트 | 설명 | 기간 | 머지 PR |
-|---|---|---|:---:|
-| [EGOSIS](https://github.com/TEAM-EGOSIS/EGOSIS) | 자체 엔진 3D 액션 게임 (C++) · 카메라 연출, 툰 셰이더 셀프 섀도우·엣지 아웃라인, IBL 스카이박스, VFX 프리팹, 빌드 파이프라인 | 2026.01 – 02 | [55](https://github.com/TEAM-EGOSIS/EGOSIS/pulls?q=is%3Apr+author%3AChang-Jin-Lee+is%3Amerged) |
-| AliceEngine <sub>(비공개)</sub> | EGOSIS용 자체 게임 엔진 · PBR 툰 셰이딩, 애니메이션 블렌드·상태머신·루트 본, GPU 인스턴싱·BVH 컬링, 3D 사운드, 이펙트·데칼 | 2026.01 – 02 | 46 |
-| [AliceFileMaker](https://github.com/TEAM-EGOSIS/AliceFileMaker) | CMakeLists.txt와 소스 디렉터리 동기화 도구 (Python) | 2026.01 | [1](https://github.com/TEAM-EGOSIS/AliceFileMaker/pulls?q=is%3Apr+author%3AChang-Jin-Lee+is%3Amerged) |
-| [NalssiUttung](https://github.com/PohangTangerines/NalssiUttung) | 장소별 날씨 정보 iOS 앱 (Swift) · 장소 상세·리스트, 비동기 카드 로딩, 검색 | 2023.09 – 11 | [9](https://github.com/PohangTangerines/NalssiUttung/pulls?q=is%3Apr+author%3AChang-Jin-Lee+is%3Amerged) |
-
 ## 🌱 Open Source Contributions
 
 <img src="https://img.shields.io/badge/projects-14-555?style=flat-square" alt="14 projects" /> <img src="https://img.shields.io/badge/merged-22-8957E5?style=flat-square&logo=git-merge&logoColor=white" alt="22 merged" /> <img src="https://img.shields.io/badge/in_review-8-238636?style=flat-square&logo=git-pull-request&logoColor=white" alt="8 in review" />
