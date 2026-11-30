@@ -5,36 +5,40 @@
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Chang-Jin-Lee&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
 -->
 
-<div align="center">
+<a href="https://github.com/Chang-Jin-Lee"><img align="right" height="100" src="https://count.getloli.com/@Changjin?name=Changjin&theme=moebooru" alt="Visitor count" /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&color=0:FFC1DA,50:D9C2FF,100:A9D6FF&text=Chang-Jin%20Lee&fontColor=FFFFFF&fontSize=52&fontAlignY=36&desc=Games%20%C2%B7%20Apps%20%C2%B7%20Dev%20Tools&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Chang-Jin Lee" />
+## <img src="https://glitch-art.vercel.app/api/simple?word=Hi%20I'm%20Chang-Jin&font=Doto" alt="Hi I'm Chang-Jin" /> 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=M%20PLUS%20Rounded%201c&weight=700&size=20&duration=3200&pause=1200&color=F48FB1&center=true&vCenter=true&width=560&height=40&lines=%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%A8%E3%82%A2%E3%83%97%E3%83%AA%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%A6%E3%80%81%E5%87%BA%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%20%E2%9C%A6;Indie%20Game%20%26%20Tool%20Developer%20from%20Korea;Unreal%20Engine%20%C3%97%20C%2B%2B%20%C3%97%20Swift;Steam%20%C2%B7%20App%20Store%20%C2%B7%20Microsoft%20Store%20%C2%B7%20FAB" alt="ゲームとアプリを作って、出しています" />
+한국에서 게임과 앱, 개발 도구를 만들어 직접 출시하는 인디 개발자입니다.
+**MEYURO**라는 이름으로 Steam · App Store · Microsoft Store · Epic FAB에 내고 있고, 쓰다가 고칠 게 보이면 오픈소스에 PR을 보냅니다.
 
-<a href="#-games"><img src="https://img.shields.io/badge/Steam-2-1b2838?style=flat-square&logo=steam&logoColor=white" alt="Steam 2" /></a>
-<a href="#-apps"><img src="https://img.shields.io/badge/App_Store-11-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store 11" /></a>
-<a href="#-apps"><img src="https://img.shields.io/badge/Microsoft_Store-12-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Store 12" /></a>
-<a href="#-unreal-engine-plugins"><img src="https://img.shields.io/badge/FAB-3-111111?style=flat-square&logo=epicgames&logoColor=white" alt="FAB 3" /></a>
-<a href="#-open-source-contributions"><img src="https://img.shields.io/badge/OSS_Merged-22-8957E5?style=flat-square&logo=github&logoColor=white" alt="Open source merged 22" /></a>
-<a href="https://meyuro.itch.io"><img src="https://img.shields.io/badge/itch.io-meyuro-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white" alt="itch.io meyuro" /></a>
+**Contributed to** — VoiceStudio ★120k · Home Assistant ★93k · CodeReviewGraph ★33k · OpenCodex ★19k · Zola ★18k · Assimp ★13k
 
-</div>
+```console
+$ whoami
+Chang-Jin Lee · indie game & tool developer · Korea
+$ echo $STACK
+C++ · Unreal Engine · Unity · Swift · Python
+$ ls ~/shipped
+steam/  ios/  macos/  windows/  toss/  fab/
+```
 
-## 🌸 About Me
+- 🎮 [내 게임](#-games) — Steam 2편 출시 준비 중, 모바일·웹 4편
+- 📱 [내 앱](#-apps) — App Store 11 · Microsoft Store 12 · 토스 미니앱 3
+- 🧩 [내 언리얼 플러그인](#-unreal-engine-plugins) — Epic FAB 3종
+- 🤝 [팀 프로젝트](#-team-projects) — C++ 자체 엔진과 3D 액션 게임, 팀 저장소 PR 111건 머지
+- 🌱 [오픈소스](#-open-source-contributions) — 9개 프로젝트에 22건 머지, 8건 리뷰 중
+- 🕹️ [itch.io](https://meyuro.itch.io) — 브라우저에서 바로 하는 프로토타입
 
-- 🎮 **인디 게임 개발** — Steam 2편 출시 준비 중(*Kiminoseidayo*, *BIER RUSH!*), 모바일·웹 게임 4편 배포
-- 🛠️ **개발 도구 제작** — macOS·Windows 유틸리티 앱과 언리얼 엔진 FAB 플러그인을 직접 만들어 출시
-- 🧱 **엔진 프로그래밍** — 팀 프로젝트로 C++ 자체 엔진(PBR 툰 셰이딩·애니메이션·GPU 인스턴싱)과 3D 액션 게임 개발
-- 🌱 **오픈소스** — VoiceStudio, Home Assistant, CodeReviewGraph, Zola, Assimp 등 PR 22건 머지
-- 💫 **좋아하는 것** — 서브컬처, VRM 캐릭터, 툰 렌더링
+#### Languages
 
-<div align="center">
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" /> <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge" alt="C#" /> <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 
-<img src="https://skillicons.dev/icons?i=cpp,unreal,unity,cs,swift,py,cmake&perline=7" alt="C++, Unreal Engine, Unity, C#, Swift, Python, CMake" />
+#### Engines & Tools
 
-</div>
+<img src="https://img.shields.io/badge/Unreal_Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine" /> <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" /> <img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode" /> <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake" />
 
-<p align="center"><sub>⋆ ˚｡⋆୨୧˚ ── ✦ ── ˚୨୧⋆｡˚ ⋆</sub></p>
+<p align="center"><sub><i>作って、出して、また作る。</i> — 만들고, 내고, 또 만든다</sub></p>
 
 ## 🎮 Games
 
@@ -338,10 +342,4 @@
 | [**MaterialX**](https://github.com/AcademySoftwareFoundation/MaterialX) | <img src="https://img.shields.io/github/stars/AcademySoftwareFoundation/MaterialX?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="AcademySoftwareFoundation/MaterialX stars" /> | mx_geompropvalue_filename geomprop 반환 | [#3063](https://github.com/AcademySoftwareFoundation/MaterialX/pull/3063) |
 | [**SPIRV-Reflect**](https://github.com/KhronosGroup/SPIRV-Reflect) | <img src="https://img.shields.io/github/stars/KhronosGroup/SPIRV-Reflect?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="KhronosGroup/SPIRV-Reflect stars" /> | 공개 헤더의 미정의 GCC_VERSION으로 폐기 메시지 유실 | [#355](https://github.com/KhronosGroup/SPIRV-Reflect/pull/355) |
 
-<div align="center">
-
-<img src="https://count.getloli.com/@Changjin?name=Changjin&theme=moebooru" alt="Visitor count" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:A9D6FF,50:D9C2FF,100:FFC1DA" width="100%" alt="" />
-
-</div>
+<p align="center"><sub>⋆ ˚｡⋆୨୧˚ thanks for visiting ˚୨୧⋆｡˚ ⋆</sub></p>
