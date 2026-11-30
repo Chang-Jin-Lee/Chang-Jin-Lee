@@ -7,19 +7,34 @@
 
 <div align="center">
 
-# Chang-Jin Lee
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&color=0:FFC1DA,50:D9C2FF,100:A9D6FF&text=Chang-Jin%20Lee&fontColor=FFFFFF&fontSize=52&fontAlignY=36&desc=Games%20%C2%B7%20Apps%20%C2%B7%20Dev%20Tools&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Chang-Jin Lee" />
 
-게임 · 앱 · 개발 도구를 만들어 직접 출시합니다
+<img src="https://readme-typing-svg.demolab.com?font=M%20PLUS%20Rounded%201c&weight=700&size=20&duration=3200&pause=1200&color=F48FB1&center=true&vCenter=true&width=560&height=40&lines=%E3%82%B2%E3%83%BC%E3%83%A0%E3%81%A8%E3%82%A2%E3%83%97%E3%83%AA%E3%82%92%E4%BD%9C%E3%81%A3%E3%81%A6%E3%80%81%E5%87%BA%E3%81%97%E3%81%A6%E3%81%84%E3%81%BE%E3%81%99%20%E2%9C%A6;Indie%20Game%20%26%20Tool%20Developer%20from%20Korea;Unreal%20Engine%20%C3%97%20C%2B%2B%20%C3%97%20Swift;Steam%20%C2%B7%20App%20Store%20%C2%B7%20Microsoft%20Store%20%C2%B7%20FAB" alt="ゲームとアプリを作って、出しています" />
 
 <a href="#-games"><img src="https://img.shields.io/badge/Steam-2-1b2838?style=flat-square&logo=steam&logoColor=white" alt="Steam 2" /></a>
 <a href="#-apps"><img src="https://img.shields.io/badge/App_Store-11-0D96F6?style=flat-square&logo=appstore&logoColor=white" alt="App Store 11" /></a>
 <a href="#-apps"><img src="https://img.shields.io/badge/Microsoft_Store-12-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="Microsoft Store 12" /></a>
 <a href="#-unreal-engine-plugins"><img src="https://img.shields.io/badge/FAB-3-111111?style=flat-square&logo=epicgames&logoColor=white" alt="FAB 3" /></a>
 <a href="#-open-source-contributions"><img src="https://img.shields.io/badge/OSS_Merged-22-8957E5?style=flat-square&logo=github&logoColor=white" alt="Open source merged 22" /></a>
-
-<sub><a href="#-games">Games</a> · <a href="#-apps">Apps</a> · <a href="#-unreal-engine-plugins">Unreal Plugins</a> · <a href="#-team-projects">Team Projects</a> · <a href="#-open-source-contributions">Open Source</a></sub>
+<a href="https://meyuro.itch.io"><img src="https://img.shields.io/badge/itch.io-meyuro-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white" alt="itch.io meyuro" /></a>
 
 </div>
+
+## 🌸 About Me
+
+- 🎮 **인디 게임 개발** — Steam 2편 출시 준비 중(*Kiminoseidayo*, *BIER RUSH!*), 모바일·웹 게임 4편 배포
+- 🛠️ **개발 도구 제작** — macOS·Windows 유틸리티 앱과 언리얼 엔진 FAB 플러그인을 직접 만들어 출시
+- 🧱 **엔진 프로그래밍** — 팀 프로젝트로 C++ 자체 엔진(PBR 툰 셰이딩·애니메이션·GPU 인스턴싱)과 3D 액션 게임 개발
+- 🌱 **오픈소스** — VoiceStudio, Home Assistant, CodeReviewGraph, Zola, Assimp 등 PR 22건 머지
+- 💫 **좋아하는 것** — 서브컬처, VRM 캐릭터, 툰 렌더링
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,unreal,unity,cs,swift,py,cmake&perline=7" alt="C++, Unreal Engine, Unity, C#, Swift, Python, CMake" />
+
+</div>
+
+<p align="center"><sub>⋆ ˚｡⋆୨୧˚ ── ✦ ── ˚୨୧⋆｡˚ ⋆</sub></p>
 
 ## 🎮 Games
 
@@ -279,52 +294,54 @@
 
 ## 🌱 Open Source Contributions
 
-<img src="https://img.shields.io/badge/projects-14-555?style=flat-square" alt="14 projects" /> <img src="https://img.shields.io/badge/merged-22-8957E5?style=flat-square&logo=git-merge&logoColor=white" alt="22 merged" /> <img src="https://img.shields.io/badge/open-8-238636?style=flat-square&logo=git-pull-request&logoColor=white" alt="8 open" />
+<img src="https://img.shields.io/badge/projects-14-555?style=flat-square" alt="14 projects" /> <img src="https://img.shields.io/badge/merged-22-8957E5?style=flat-square&logo=git-merge&logoColor=white" alt="22 merged" /> <img src="https://img.shields.io/badge/in_review-8-238636?style=flat-square&logo=git-pull-request&logoColor=white" alt="8 in review" />
+
+<sub>GitHub 스타 순으로 정렬했습니다.</sub>
 
 ### Merged
 
-| 프로젝트 | 내용 | PR |
-|---|---|---|
-| [Home Assistant](https://github.com/home-assistant/core) | SMTP 이미지 첨부 MIME 서브타입 수정 | [#176774](https://github.com/home-assistant/core/pull/176774) |
-| | AlarmDecoder 재접속 라이브러리 핀 상향 | [#181384](https://github.com/home-assistant/core/pull/181384) |
-| [Assimp](https://github.com/assimp/assimp) | 애니메이션 보간 회귀 테스트 추가 | [#6831](https://github.com/assimp/assimp/pull/6831) |
-| | glTF 익스포터 tick rate 0 나눗셈 가드 | [#6835](https://github.com/assimp/assimp/pull/6835) |
-| | 숫자 아닌 배열 원소 읽기 성공 오보 수정 | [#6830](https://github.com/assimp/assimp/pull/6830) |
-| [Zola](https://github.com/getzola/zola) | Vercel 설치 명령 길이 제한 오류 수정 | [#3196](https://github.com/getzola/zola/pull/3196) |
-| [VoiceStudio](https://github.com/debpalash/VoiceStudio) | 경로 잘림과 양방향 텍스트 분리 | [#1916](https://github.com/debpalash/VoiceStudio/pull/1916) |
-| | 사용 불가 엔진 행 안내 경로 추가 | [#1917](https://github.com/debpalash/VoiceStudio/pull/1917) |
-| | 첫 실행 로그 보존, 화면엔 끝부분만 | [#1918](https://github.com/debpalash/VoiceStudio/pull/1918) |
-| | 런치패드 히어로 압축 대신 스크롤 | [#1919](https://github.com/debpalash/VoiceStudio/pull/1919) |
-| | 백엔드 로그 롤오버 추적과 백업 정리 | [#1920](https://github.com/debpalash/VoiceStudio/pull/1920) |
-| | 브라우저 확장 예외 오류 보고 제외 | [#1924](https://github.com/debpalash/VoiceStudio/pull/1924) |
-| | Tauri 탭 Clear가 stderr 지우던 문제 | [#1925](https://github.com/debpalash/VoiceStudio/pull/1925) |
-| | 캡처 응답의 null 구간 끝을 반올림 없이 전달 | [#1959](https://github.com/debpalash/VoiceStudio/pull/1959) |
-| [CodeReviewGraph](https://github.com/tirth8205/code-review-graph) | JSON 설정 파일 비ASCII 경로 보존 | [#682](https://github.com/tirth8205/code-review-graph/pull/682) |
-| | stat 불가 경로에 watch 루프 종료 수정 | [#959](https://github.com/tirth8205/code-review-graph/pull/959) |
-| | 점 붙은 파이썬 임포트 엔드포인트 인식 수정 | [#960](https://github.com/tirth8205/code-review-graph/pull/960) |
-| [OpenCodex](https://github.com/lidge-jun/opencodex) | Storage 진단 대시보드 페이지 추가 | [#173](https://github.com/lidge-jun/opencodex/pull/173) |
-| | WAL SQLite 부작용 없는 읽기 전용 수정 | [#187](https://github.com/lidge-jun/opencodex/pull/187) |
-| [Foundation Sunshine](https://github.com/AlkaidLab/foundation-sunshine) | 빌드 문서 주소 및 이름 수정 | [#810](https://github.com/AlkaidLab/foundation-sunshine/pull/810) |
-| [unsnooze](https://github.com/saaranshM/unsnooze) | daemon.log 모드 테스트의 umask 의존 제거 | [#22](https://github.com/saaranshM/unsnooze/pull/22) |
-| [sprite-gen](https://github.com/aldegad/sprite-gen) | --body-height는 목표값이라 짧은 상태도 스케일 | [#28](https://github.com/aldegad/sprite-gen/pull/28) |
+| 프로젝트 | ⭐ | 내용 | PR |
+|---|---|---|---|
+| [**VoiceStudio**](https://github.com/debpalash/VoiceStudio) | <img src="https://img.shields.io/github/stars/debpalash/VoiceStudio?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="debpalash/VoiceStudio stars" /> | 경로 잘림과 양방향 텍스트 분리 | [#1916](https://github.com/debpalash/VoiceStudio/pull/1916) |
+|  |  | 사용 불가 엔진 행 안내 경로 추가 | [#1917](https://github.com/debpalash/VoiceStudio/pull/1917) |
+|  |  | 첫 실행 로그 보존, 화면엔 끝부분만 | [#1918](https://github.com/debpalash/VoiceStudio/pull/1918) |
+|  |  | 런치패드 히어로 압축 대신 스크롤 | [#1919](https://github.com/debpalash/VoiceStudio/pull/1919) |
+|  |  | 백엔드 로그 롤오버 추적과 백업 정리 | [#1920](https://github.com/debpalash/VoiceStudio/pull/1920) |
+|  |  | 브라우저 확장 예외 오류 보고 제외 | [#1924](https://github.com/debpalash/VoiceStudio/pull/1924) |
+|  |  | Tauri 탭 Clear가 stderr 지우던 문제 | [#1925](https://github.com/debpalash/VoiceStudio/pull/1925) |
+|  |  | 캡처 응답의 null 구간 끝을 반올림 없이 전달 | [#1959](https://github.com/debpalash/VoiceStudio/pull/1959) |
+| [**Home Assistant**](https://github.com/home-assistant/core) | <img src="https://img.shields.io/github/stars/home-assistant/core?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="home-assistant/core stars" /> | SMTP 이미지 첨부 MIME 서브타입 수정 | [#176774](https://github.com/home-assistant/core/pull/176774) |
+|  |  | AlarmDecoder 재접속 라이브러리 핀 상향 | [#181384](https://github.com/home-assistant/core/pull/181384) |
+| [**CodeReviewGraph**](https://github.com/tirth8205/code-review-graph) | <img src="https://img.shields.io/github/stars/tirth8205/code-review-graph?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="tirth8205/code-review-graph stars" /> | JSON 설정 파일 비ASCII 경로 보존 | [#682](https://github.com/tirth8205/code-review-graph/pull/682) |
+|  |  | stat 불가 경로에 watch 루프 종료 수정 | [#959](https://github.com/tirth8205/code-review-graph/pull/959) |
+|  |  | 점 붙은 파이썬 임포트 엔드포인트 인식 수정 | [#960](https://github.com/tirth8205/code-review-graph/pull/960) |
+| [**OpenCodex**](https://github.com/lidge-jun/opencodex) | <img src="https://img.shields.io/github/stars/lidge-jun/opencodex?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="lidge-jun/opencodex stars" /> | Storage 진단 대시보드 페이지 추가 | [#173](https://github.com/lidge-jun/opencodex/pull/173) |
+|  |  | WAL SQLite 부작용 없는 읽기 전용 수정 | [#187](https://github.com/lidge-jun/opencodex/pull/187) |
+| [**Zola**](https://github.com/getzola/zola) | <img src="https://img.shields.io/github/stars/getzola/zola?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="getzola/zola stars" /> | Vercel 설치 명령 길이 제한 오류 수정 | [#3196](https://github.com/getzola/zola/pull/3196) |
+| [**Assimp**](https://github.com/assimp/assimp) | <img src="https://img.shields.io/github/stars/assimp/assimp?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="assimp/assimp stars" /> | 애니메이션 보간 회귀 테스트 추가 | [#6831](https://github.com/assimp/assimp/pull/6831) |
+|  |  | glTF 익스포터 tick rate 0 나눗셈 가드 | [#6835](https://github.com/assimp/assimp/pull/6835) |
+|  |  | 숫자 아닌 배열 원소 읽기 성공 오보 수정 | [#6830](https://github.com/assimp/assimp/pull/6830) |
+| [**Foundation Sunshine**](https://github.com/AlkaidLab/foundation-sunshine) | <img src="https://img.shields.io/github/stars/AlkaidLab/foundation-sunshine?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="AlkaidLab/foundation-sunshine stars" /> | 빌드 문서 주소 및 이름 수정 | [#810](https://github.com/AlkaidLab/foundation-sunshine/pull/810) |
+| [**sprite-gen**](https://github.com/aldegad/sprite-gen) | <img src="https://img.shields.io/github/stars/aldegad/sprite-gen?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="aldegad/sprite-gen stars" /> | --body-height는 목표값이라 짧은 상태도 스케일 | [#28](https://github.com/aldegad/sprite-gen/pull/28) |
+| [**unsnooze**](https://github.com/saaranshM/unsnooze) | <img src="https://img.shields.io/github/stars/saaranshM/unsnooze?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="saaranshM/unsnooze stars" /> | daemon.log 모드 테스트의 umask 의존 제거 | [#22](https://github.com/saaranshM/unsnooze/pull/22) |
 
 ### In Review
 
-| 프로젝트 | 내용 | PR |
-|---|---|---|
-| [Unreal Engine](https://github.com/EpicGames/UnrealEngine) | glTF 결합 옵션 업그레이드 경로 복원 | [#15041](https://github.com/EpicGames/UnrealEngine/pull/15041) |
-| [Assimp](https://github.com/assimp/assimp) | glTF morph 메시 블렌딩 방식 지정 | [#6829](https://github.com/assimp/assimp/pull/6829) |
-| [Khronos glslang](https://github.com/KhronosGroup/glslang) | --no-link 미정의 함수 호출을 컴파일 오류로 | [#4414](https://github.com/KhronosGroup/glslang/pull/4414) |
-| | storage bool 저장 시 실제 bool만 인코딩 | [#4415](https://github.com/KhronosGroup/glslang/pull/4415) |
-| | 행렬 스위즐 미구현 시 무효 모듈 방지 | [#4416](https://github.com/KhronosGroup/glslang/pull/4416) |
-| [SPIRV-Reflect](https://github.com/KhronosGroup/SPIRV-Reflect) | 공개 헤더의 미정의 GCC_VERSION으로 폐기 메시지 유실 | [#355](https://github.com/KhronosGroup/SPIRV-Reflect/pull/355) |
-| [MaterialX](https://github.com/AcademySoftwareFoundation/MaterialX) | mx_geompropvalue_filename geomprop 반환 | [#3063](https://github.com/AcademySoftwareFoundation/MaterialX/pull/3063) |
-| [OpenHands](https://github.com/OpenHands/OpenHands) | skills 캐시를 활성 backend로 스코프 | [#17174](https://github.com/OpenHands/OpenHands/pull/17174) |
-
----
+| 프로젝트 | ⭐ | 내용 | PR |
+|---|---|---|---|
+| [**Unreal Engine**](https://github.com/EpicGames/UnrealEngine) | <sub>Epic 비공개</sub> | glTF 결합 옵션 업그레이드 경로 복원 | [#15041](https://github.com/EpicGames/UnrealEngine/pull/15041) |
+| [**OpenHands**](https://github.com/OpenHands/OpenHands) | <img src="https://img.shields.io/github/stars/OpenHands/OpenHands?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="OpenHands/OpenHands stars" /> | skills 캐시를 활성 backend로 스코프 | [#17174](https://github.com/OpenHands/OpenHands/pull/17174) |
+| [**Assimp**](https://github.com/assimp/assimp) | <img src="https://img.shields.io/github/stars/assimp/assimp?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="assimp/assimp stars" /> | glTF morph 메시 블렌딩 방식 지정 | [#6829](https://github.com/assimp/assimp/pull/6829) |
+| [**Khronos glslang**](https://github.com/KhronosGroup/glslang) | <img src="https://img.shields.io/github/stars/KhronosGroup/glslang?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="KhronosGroup/glslang stars" /> | --no-link 미정의 함수 호출을 컴파일 오류로 | [#4414](https://github.com/KhronosGroup/glslang/pull/4414) |
+|  |  | storage bool 저장 시 실제 bool만 인코딩 | [#4415](https://github.com/KhronosGroup/glslang/pull/4415) |
+|  |  | 행렬 스위즐 미구현 시 무효 모듈 방지 | [#4416](https://github.com/KhronosGroup/glslang/pull/4416) |
+| [**MaterialX**](https://github.com/AcademySoftwareFoundation/MaterialX) | <img src="https://img.shields.io/github/stars/AcademySoftwareFoundation/MaterialX?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="AcademySoftwareFoundation/MaterialX stars" /> | mx_geompropvalue_filename geomprop 반환 | [#3063](https://github.com/AcademySoftwareFoundation/MaterialX/pull/3063) |
+| [**SPIRV-Reflect**](https://github.com/KhronosGroup/SPIRV-Reflect) | <img src="https://img.shields.io/github/stars/KhronosGroup/SPIRV-Reflect?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="KhronosGroup/SPIRV-Reflect stars" /> | 공개 헤더의 미정의 GCC_VERSION으로 폐기 메시지 유실 | [#355](https://github.com/KhronosGroup/SPIRV-Reflect/pull/355) |
 
 <div align="center">
 
 <img src="https://count.getloli.com/@Changjin?name=Changjin&theme=moebooru" alt="Visitor count" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:A9D6FF,50:D9C2FF,100:FFC1DA" width="100%" alt="" />
 
 </div>
