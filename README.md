@@ -9,37 +9,6 @@
 
 ## <img src="https://glitch-art.vercel.app/api/simple?word=Hi%20I'm%20Chang-Jin&font=Doto" alt="Hi I'm Chang-Jin" /> 👋
 
-한국에서 게임과 앱, 개발 도구를 만들어 직접 출시하는 인디 개발자입니다.
-**MEYURO**라는 이름으로 Steam · App Store · Microsoft Store · Epic FAB에 내고 있고, 쓰다가 고칠 게 보이면 오픈소스에 PR을 보냅니다.
-
-**Contributed to** — VoiceStudio ★120k · Home Assistant ★93k · CodeReviewGraph ★33k · OpenCodex ★19k · Zola ★18k · Assimp ★13k
-
-```console
-$ whoami
-Chang-Jin Lee · indie game & tool developer · Korea
-$ echo $STACK
-C++ · Unreal Engine · Unity · Swift · Python
-$ ls ~/shipped
-steam/  ios/  macos/  windows/  toss/  fab/
-```
-
-- 🎮 [내 게임](#-games) — Steam 2편 출시 준비 중, 모바일·웹 4편
-- 📱 [내 앱](#-apps) — App Store 11 · Microsoft Store 12 · 토스 미니앱 3
-- 🧩 [내 언리얼 플러그인](#-unreal-engine-plugins) — Epic FAB 3종
-- 🤝 [팀 프로젝트](#-team-projects) — C++ 자체 엔진과 3D 액션 게임, 팀 저장소 PR 111건 머지
-- 🌱 [오픈소스](#-open-source-contributions) — 9개 프로젝트에 22건 머지, 8건 리뷰 중
-- 🕹️ [itch.io](https://meyuro.itch.io) — 브라우저에서 바로 하는 프로토타입
-
-#### Languages
-
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" /> <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge" alt="C#" /> <img src="https://img.shields.io/badge/Swift-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-
-#### Engines & Tools
-
-<img src="https://img.shields.io/badge/Unreal_Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine" /> <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" /> <img src="https://img.shields.io/badge/Xcode-147EFB?style=for-the-badge&logo=xcode&logoColor=white" alt="Xcode" /> <img src="https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white" alt="CMake" />
-
-<p align="center"><sub><i>作って、出して、また作る。</i> — 만들고, 내고, 또 만든다</sub></p>
-
 ## 🎮 Games
 
 ### Steam
