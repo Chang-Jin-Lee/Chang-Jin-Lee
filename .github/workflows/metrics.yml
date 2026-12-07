@@ -23,7 +23,7 @@ jobs:
           plugin_languages_ignored: >-
             html, css, scss, javascript, jupyter notebook, rich text format
           plugin_languages_details: bytes-size, percentage
-      # 오른쪽 카드: 잔디 캘린더 · 고정 레포
+      # 오른쪽 카드: 잔디 캘린더 · 대표 레포 (프로필 핀과 별개로 여기서 지정)
       - uses: lowlighter/metrics@latest
         with:
           filename: github-metrics-right.svg
@@ -33,4 +33,5 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
           plugin_repositories: yes
-          plugin_repositories_pinned: 4
+          plugin_repositories_featured: >-
+            AliceEngine-Optimization, D3D11-AliceTutorial, UnrealMapTileEditor, AliceEngine-Singularity
