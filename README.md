@@ -1,71 +1,52 @@
-<!--
-## Info
-
-[![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=whoamicj)](https://solved.ac/whoamicj/)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Chang-Jin-Lee&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
--->
-
-<a href="https://github.com/Chang-Jin-Lee"><img align="right" height="100" src="https://count.getloli.com/@Changjin?name=Changjin&theme=moebooru" alt="Visitor count" /></a>
-
-## <img src="https://glitch-art.vercel.app/api/simple?word=Hi%20I'm%20Chang-Jin&font=Doto" alt="Hi I'm Chang-Jin" /> 👋
-
-프로그래밍과 아트에 관심이 많습니다 🎨
-
-**Contributed to** · VoiceStudio ★120k · Home Assistant ★93k · Zola ★18k · Assimp ★13k
+<p align="center">
+  <img src="github-metrics-left.svg" width="48%" />
+  <img src="github-metrics-right.svg" width="48%" />
+</p>
 
 ## 🎮 Games
 
-### Steam <sub>출시 예정</sub>
-
 <table width="100%">
   <tr>
-    <td align="center" valign="top" width="132">
-      <b>Kiminoseidayo</b><br/>
-      <sub>2~4인 협동 · 데모 무료</sub><br/>
-      <a href="https://store.steampowered.com/app/5381010/Kiminoseidayo/"><img src="https://img.shields.io/badge/Steam-Store-1b2838?logo=steam&logoColor=white" alt="View on Steam" /></a>
+    <td align="center" valign="top" width="50%">
+      <a href="https://store.steampowered.com/app/5381010/Kiminoseidayo/"><img src="img/kiminoseidayo.jpg" width="100%" alt="Kiminoseidayo" /></a><br/>
+      <b>Kiminoseidayo</b> · <sub>2~4인 협동 · 데모 무료</sub><br/>
+      <a href="https://store.steampowered.com/app/5381010/Kiminoseidayo/"><img src="https://img.shields.io/badge/Steam-%EC%B6%9C%EC%8B%9C_%EC%98%88%EC%A0%95-1b2838?logo=steam&logoColor=white" alt="Steam 출시 예정" /></a>
     </td>
-    <td align="center" valign="top" width="132">
-      <b>BIER RUSH!</b><br/>
-      <sub>맥주홀 질주 액션</sub><br/>
-      <a href="https://store.steampowered.com/app/3619110/BIER_RUSH/"><img src="https://img.shields.io/badge/Steam-Store-1b2838?logo=steam&logoColor=white" alt="View on Steam" /></a>
+    <td align="center" valign="top" width="50%">
+      <a href="https://store.steampowered.com/app/3619110/BIER_RUSH/"><img src="img/bier-rush.jpg" width="100%" alt="BIER RUSH!" /></a><br/>
+      <b>BIER RUSH!</b> · <sub>맥주홀 질주 액션</sub><br/>
+      <a href="https://store.steampowered.com/app/3619110/BIER_RUSH/"><img src="https://img.shields.io/badge/Steam-%EC%B6%9C%EC%8B%9C_%EC%98%88%EC%A0%95-1b2838?logo=steam&logoColor=white" alt="Steam 출시 예정" /></a>
     </td>
-    <td width="132"></td>
-    <td width="132"></td>
-    <td width="132"></td>
-    <td width="132"></td>
   </tr>
 </table>
 
-### Mobile · Web
-
 <table width="100%">
   <tr>
-    <td align="center" valign="top" width="132">
+    <td align="center" valign="top" width="25%">
       <b>CoinFlip</b><br/>
       <sub>동전 던지기 승부</sub><br/>
       <a href="https://apps.apple.com/kr/app/coinflip-%EB%8F%99%EC%A0%84%EB%8D%98%EC%A7%80%EA%B8%B0/id6815095221"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="20" /></a><br/><a href="https://meyuro.itch.io/coinflip"><img src="https://img.shields.io/badge/itch.io-Play-FA5C5C?logo=itchdotio&logoColor=white" alt="Play on itch.io" /></a>
     </td>
-    <td align="center" valign="top" width="132">
+    <td align="center" valign="top" width="25%">
       <b>Boss Gambit</b><br/>
       <sub>7×7 카드 전략 대전</sub><br/>
       <a href="https://apps.apple.com/kr/app/boss-gambit/id6824277778"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="20" /></a>
     </td>
-    <td align="center" valign="top" width="132">
+    <td align="center" valign="top" width="25%">
       <b>DECKMATE</b><br/>
       <sub>체스 + 행동 카드</sub><br/>
       <a href="https://apps.apple.com/kr/app/deckmate/id6824416867"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="20" /></a>
     </td>
-    <td align="center" valign="top" width="132">
+    <td align="center" valign="top" width="25%">
       <b>TURNTABLE</b><br/>
       <sub>리듬 아케이드 · 프로토타입</sub><br/>
       <a href="https://meyuro.itch.io/turntable"><img src="https://img.shields.io/badge/itch.io-Play-FA5C5C?logo=itchdotio&logoColor=white" alt="Play on itch.io" /></a>
     </td>
-    <td width="132"></td>
-    <td width="132"></td>
   </tr>
 </table>
 
-## 📱 Apps
+<details>
+<summary><b>📱 Apps &amp; Tools</b> <sub>iOS · macOS · Windows · Toss 미니앱</sub></summary>
 
 ### iOS
 
@@ -219,9 +200,10 @@
   </tr>
 </table>
 
-## 🧩 Unreal Engine Plugins
+</details>
 
-<sub>Epic Games FAB 마켓플레이스</sub>
+<details>
+<summary><b>🧩 Unreal Engine Plugins</b> <sub>FAB 마켓플레이스</sub></summary>
 
 <table width="100%">
   <tr>
@@ -246,7 +228,10 @@
   </tr>
 </table>
 
-## 🌱 Open Source Contributions
+</details>
+
+<details>
+<summary><b>🌱 Open Source Contributions</b> <sub>merged 22 · in review 8</sub></summary>
 
 <img src="https://img.shields.io/badge/projects-14-555?style=flat-square" alt="14 projects" /> <img src="https://img.shields.io/badge/merged-22-8957E5?style=flat-square&logo=git-merge&logoColor=white" alt="22 merged" /> <img src="https://img.shields.io/badge/in_review-8-238636?style=flat-square&logo=git-pull-request&logoColor=white" alt="8 in review" />
 
@@ -292,4 +277,4 @@
 | [**MaterialX**](https://github.com/AcademySoftwareFoundation/MaterialX) | <img src="https://img.shields.io/github/stars/AcademySoftwareFoundation/MaterialX?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="AcademySoftwareFoundation/MaterialX stars" /> | mx_geompropvalue_filename geomprop 반환 | [#3063](https://github.com/AcademySoftwareFoundation/MaterialX/pull/3063) |
 | [**SPIRV-Reflect**](https://github.com/KhronosGroup/SPIRV-Reflect) | <img src="https://img.shields.io/github/stars/KhronosGroup/SPIRV-Reflect?style=flat-square&logo=github&label=&color=FFC1DA&labelColor=555" alt="KhronosGroup/SPIRV-Reflect stars" /> | 공개 헤더의 미정의 GCC_VERSION으로 폐기 메시지 유실 | [#355](https://github.com/KhronosGroup/SPIRV-Reflect/pull/355) |
 
-<p align="center"><sub>⋆ ˚｡⋆୨୧˚ thanks for visiting ˚୨୧⋆｡˚ ⋆</sub></p>
+</details>
