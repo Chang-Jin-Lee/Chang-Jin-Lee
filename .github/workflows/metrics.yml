@@ -34,4 +34,4 @@ jobs:
           plugin_isocalendar_duration: full-year
           plugin_repositories: yes
           plugin_repositories_featured: >-
-            AliceEngine-Optimization, D3D11-AliceTutorial, UnrealMapTileEditor, AliceEngine-Singularity
+            AliceEngine-Optimization, D3D11-AliceTutorial
