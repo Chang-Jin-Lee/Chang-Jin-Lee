@@ -7,15 +7,20 @@
 
 <table width="100%">
   <tr>
-    <td align="center" valign="top" width="50%">
+    <td align="center" valign="top" width="33%">
       <a href="https://store.steampowered.com/app/5381010/Kiminoseidayo/"><img src="img/kiminoseidayo.jpg" width="100%" alt="Kiminoseidayo" /></a><br/>
       <b>Kiminoseidayo</b> · <sub>2~4인 협동 · 데모 무료</sub><br/>
       <a href="https://store.steampowered.com/app/5381010/Kiminoseidayo/"><img src="https://img.shields.io/badge/Steam-%EC%B6%9C%EC%8B%9C_%EC%98%88%EC%A0%95-1b2838?logo=steam&logoColor=white" alt="Steam 출시 예정" /></a>
     </td>
-    <td align="center" valign="top" width="50%">
+    <td align="center" valign="top" width="33%">
       <a href="https://store.steampowered.com/app/3619110/BIER_RUSH/"><img src="img/bier-rush.jpg" width="100%" alt="BIER RUSH!" /></a><br/>
       <b>BIER RUSH!</b> · <sub>맥주홀 질주 액션</sub><br/>
       <a href="https://store.steampowered.com/app/3619110/BIER_RUSH/"><img src="https://img.shields.io/badge/Steam-%EC%B6%9C%EC%8B%9C_%EC%98%88%EC%A0%95-1b2838?logo=steam&logoColor=white" alt="Steam 출시 예정" /></a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://store.steampowered.com/app/5801720/Kawaii_Gunfire/"><img src="img/kawaii-gunfire.jpg" width="100%" alt="Kawaii Gunfire" /></a><br/>
+      <b>Kawaii Gunfire</b> · <sub>1~4인 협동 3인칭 슈터</sub><br/>
+      <a href="https://store.steampowered.com/app/5801720/Kawaii_Gunfire/"><img src="https://img.shields.io/badge/Steam-%EC%B6%9C%EC%8B%9C_%EC%98%88%EC%A0%95-1b2838?logo=steam&logoColor=white" alt="Steam 출시 예정" /></a>
     </td>
   </tr>
 </table>
