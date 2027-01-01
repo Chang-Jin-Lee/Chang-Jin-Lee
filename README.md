@@ -27,25 +27,43 @@
 
 <table width="100%">
   <tr>
-    <td align="center" valign="top" width="25%">
-      <b>CoinFlip</b><br/>
-      <sub>동전 던지기 승부</sub><br/>
-      <a href="https://apps.apple.com/kr/app/coinflip-%EB%8F%99%EC%A0%84%EB%8D%98%EC%A7%80%EA%B8%B0/id6815095221"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="20" /></a><br/><a href="https://meyuro.itch.io/coinflip"><img src="https://img.shields.io/badge/itch.io-Play-FA5C5C?logo=itchdotio&logoColor=white" alt="Play on itch.io" /></a>
+    <td align="center" valign="top" width="33%">
+      <a href="https://apps.apple.com/kr/app/%E3%82%A2%E3%83%AA%E3%82%B9%E3%81%AA%E3%81%A7%E3%81%AA%E3%81%A7/id6784961394"><img src="img/icons/alice-nadenade.png" width="96" alt="アリスなでなで 앱 아이콘" /></a><br/>
+      <b>アリスなでなで</b><br/>
+      <sub>비밀 인사를 외우는 토끼 귀 앨리스 · <b>₩3,300</b></sub><br/>
+      <a href="https://apps.apple.com/kr/app/%E3%82%A2%E3%83%AA%E3%82%B9%E3%81%AA%E3%81%A7%E3%81%AA%E3%81%A7/id6784961394"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="20" /></a>
     </td>
-    <td align="center" valign="top" width="25%">
+    <td align="center" valign="top" width="33%">
+      <a href="https://apps.apple.com/kr/app/boss-gambit/id6824277778"><img src="img/icons/boss-gambit.png" width="96" alt="Boss Gambit 앱 아이콘" /></a><br/>
       <b>Boss Gambit</b><br/>
-      <sub>7×7 카드 전략 대전</sub><br/>
+      <sub>버린 카드가 보스가 되는 7×7 카드 전략</sub><br/>
       <a href="https://apps.apple.com/kr/app/boss-gambit/id6824277778"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="20" /></a>
     </td>
-    <td align="center" valign="top" width="25%">
+    <td align="center" valign="top" width="33%">
+      <a href="https://apps.apple.com/kr/app/deckmate/id6824416867"><img src="img/icons/deckmate.png" width="96" alt="DECKMATE 앱 아이콘" /></a><br/>
       <b>DECKMATE</b><br/>
-      <sub>체스 + 행동 카드</sub><br/>
+      <sub>매 턴 카드가 움직일 횟수를 정하는 체스</sub><br/>
       <a href="https://apps.apple.com/kr/app/deckmate/id6824416867"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="20" /></a>
     </td>
-    <td align="center" valign="top" width="25%">
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <a href="https://apps.apple.com/kr/app/coinflip-%EB%8F%99%EC%A0%84%EB%8D%98%EC%A7%80%EA%B8%B0/id6815095221"><img src="img/icons/coinflip.png" width="96" alt="CoinFlip 앱 아이콘" /></a><br/>
+      <b>CoinFlip</b><br/>
+      <sub>앞면일까 뒷면일까, 3D 동전 던지기</sub><br/>
+      <a href="https://apps.apple.com/kr/app/coinflip-%EB%8F%99%EC%A0%84%EB%8D%98%EC%A7%80%EA%B8%B0/id6815095221"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="20" /></a><br/><a href="https://meyuro.itch.io/coinflip"><img src="https://img.shields.io/badge/itch.io-Play-FA5C5C?logo=itchdotio&logoColor=white" alt="Play on itch.io" /></a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <a href="https://meyuro.itch.io/turntable"><img src="img/icons/turntable.png" width="96" alt="TURNTABLE 앱 아이콘" /></a><br/>
       <b>TURNTABLE</b><br/>
-      <sub>리듬 아케이드 · 프로토타입</sub><br/>
-      <a href="https://meyuro.itch.io/turntable"><img src="https://img.shields.io/badge/itch.io-Play-FA5C5C?logo=itchdotio&logoColor=white" alt="Play on itch.io" /></a>
+      <sub>박자에 맞춰 피하는 리듬 액션</sub><br/>
+      <img src="https://img.shields.io/badge/App_Store-%EC%B6%9C%EC%8B%9C_%EC%98%88%EC%A0%95-0D96F6?logo=appstore&logoColor=white" alt="App Store 출시 예정" /><br/><a href="https://meyuro.itch.io/turntable"><img src="https://img.shields.io/badge/itch.io-Play-FA5C5C?logo=itchdotio&logoColor=white" alt="Play on itch.io" /></a>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="img/icons/burstframe.png" width="96" alt="BurstFrame 앱 아이콘" /><br/>
+      <b>BurstFrame</b><br/>
+      <sub>엄폐하고 쏘는 미소녀 건슈팅</sub><br/>
+      <img src="https://img.shields.io/badge/App_Store-%EC%B6%9C%EC%8B%9C_%EC%98%88%EC%A0%95-0D96F6?logo=appstore&logoColor=white" alt="App Store 출시 예정" />
     </td>
   </tr>
 </table>
@@ -58,15 +76,11 @@
 <table width="100%">
   <tr>
     <td align="center" valign="top" width="132">
-      <b>アリスなでなで</b><br/>
-      <sub>VRM 3D 캐릭터 · <b>₩3,300</b></sub><br/>
-      <a href="https://apps.apple.com/kr/app/%E3%82%A2%E3%83%AA%E3%82%B9%E3%81%AA%E3%81%A7%E3%81%AA%E3%81%A7/id6784961394"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="20" /></a>
-    </td>
-    <td align="center" valign="top" width="132">
       <b>SickSangHae</b><br/>
       <sub>식재료 유통기한</sub><br/>
       <a href="https://apps.apple.com/kr/app/sicksanghae/id6480253083"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" height="20" /></a>
     </td>
+    <td width="132"></td>
     <td width="132"></td>
     <td width="132"></td>
     <td width="132"></td>
